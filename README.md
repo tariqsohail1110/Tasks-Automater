@@ -1,0 +1,1 @@
+Frustated by doing your everyday windows tasks manually? Well, this repository contains python scripts to perform them automatically for you, just save the script and automate it through the "Task Schedyuler" in wondows.
